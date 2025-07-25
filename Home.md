@@ -72,5 +72,54 @@ The authors implement **Hamiltonian Neural Networks (HNNs)** to solve Hamilton�
 ## ✅ Take‑away
 This paper demonstrates the **potential of HNNs to outperform standard numerical integrators** in solving geodesic motion in complex gravitational backgrounds—especially in **unstable regimes** where error accumulation is problematic. The approach is promising for future applications in **string‑theoretic geometries** and more general dynamical systems.
 
-Let me know if you’d like help generating figures‑in‑MDX from their datasets or code snippets for training similar HNN models.
-::contentReference[oaicite:9]{index=9}
+
+# [A new approach and code for spinning black holes in modified gravity](https://arxiv.org/pdf/2212.07293)
+
+**Authors:** Amélie Algeri, Thomas P. Sotiriou, and Marco Crisostomi  
+**arXiv:** 2212.07293 • December 2022  
+**Context:** Scalar-Tensor Theories, Horndeski & Beyond-Horndeski Gravity
+
+---
+
+## 🧠 Core Idea
+- Presents a new **numerical framework** to construct **spinning black hole (BH) solutions** in **shift-symmetric scalar-tensor theories** (e.g. Horndeski gravity).
+- Unlike previous perturbative or analytical approaches, this method solves the **full, nonlinear field equations**.
+
+---
+
+## 🛠️ Methodology
+- Based on a **3+1 decomposition** of spacetime with **axisymmetric ansatz**.
+- Adopts **radial compactification** to handle BH asymptotics and **pseudo-spectral methods** to achieve high precision.
+- Code is general and modular, able to handle a **variety of scalar-tensor models**.
+
+---
+
+## 📊 Results
+- Demonstrates existence of **rotating black hole solutions** with non-trivial scalar fields (i.e. "hair") for several theories beyond GR.
+- Finds deviations from the Kerr solution in both metric and scalar field configurations.
+- Offers strong numerical evidence that **regular, asymptotically flat, rotating BHs** exist in large regions of parameter space.
+
+---
+
+## 💡 Highlights
+| Feature                   | Description |
+|--------------------------|-------------|
+| **Theory**               | Shift-symmetric scalar-tensor gravity |
+| **BH Type**              | Rotating (non-Kerr) |
+| **Method**               | Full nonlinear solver (non-perturbative) |
+| **Tool**                 | Custom numerical code using pseudo-spectral methods |
+| **Validation**           | Matches known solutions in GR limit |
+
+---
+
+## 🧭 Future Directions
+- Extend to dynamical spacetime simulations and BH mergers.
+- Analyze observational signatures (e.g. shadows, gravitational waves).
+- Public release of code to support broader model testing.
+
+---
+
+## ✅ Takeaway
+This work bridges the gap between **numerical relativity and modified gravity**, allowing researchers to explore spinning BH solutions in full generality beyond GR, and paves the way for strong-field tests of gravity.
+
+
