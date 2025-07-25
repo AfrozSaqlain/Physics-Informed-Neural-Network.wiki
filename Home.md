@@ -2,7 +2,7 @@ Welcome to the Physics-Informed-Neural-Network wiki!
 
 Here we can add papers link for future reference.
 
-# Hamiltonian Neural Networks approach to fuzzball geodesics
+# [Hamiltonian Neural Networks approach to fuzzball geodesics](https://arxiv.org/pdf/2502.20881)
 
 **Authors:** Andrea Cipriani, Alessandro De Santis, Giorgio Di Russo, Alfredo Grillo, Luca Tabarroni  
 **arXiv:** 2502.20881 [v3] (last revised July 16 2025):contentReference[oaicite:1]{index=1}  
